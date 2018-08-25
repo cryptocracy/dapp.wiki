@@ -1,4 +1,6 @@
 # sample Tag
+
+about Tagging, the file names needs prefixed (`image_` and `tag_`) and concatenated with an incremental value, for example the associated image would be `image_1.png` and the 
 ```
 {
    "coordinates":{
@@ -12,8 +14,8 @@
    "image":{
       "url":"url-to-img-uploaded-to-users-gaia-bucket"
    },
-   "active": true,
    "createdtime":1533912625383,
+   "archived": false,
    "v":"0.0.1",
    "id":""
 }
@@ -30,6 +32,7 @@
    "complete":true,
    "completedtime":1533956969175,
    "createdtime":1533012828889,
+   "archived": false,
    "v":"0.0.1",
    "id":""
 }
@@ -65,6 +68,7 @@
    },
    "completedtime":"",
    "createdtime":1533912654214,
+   "archived": false,
    "v":"0.0.1",
    "id":"",
    "tags":[
