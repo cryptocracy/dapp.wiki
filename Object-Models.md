@@ -3,8 +3,6 @@
 Info: Tags, the file names are prefixed (`image_` and `tag_`) and concatenated with an incremental value, for example `tag_1.json` would be similar to the following sample json itself. (The associated image uploaded image would be `image_1.png`.) 
 
 Both image png and Tag json files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods.
-
-
 ```
 {
    "coordinates":{
@@ -105,3 +103,5 @@ Once again the Project json files are stored in the users preferred storage, tha
    ]
 }
 ```
+
+***
