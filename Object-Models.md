@@ -23,7 +23,7 @@
 ```
 {
   "contacts":{
-    "website":"cryptocracy.io",
+    "website":"https://cryptocracy.io",
     "phone":"888-747-1337",
     "email":"admin@cryptocracy.io"
   },
