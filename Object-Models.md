@@ -5,13 +5,11 @@ Info: Tags, the file names are prefixed (`image_` and `tag_`) and concatenated w
 Both image png and Tag json files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods.
 ```
 {
+   "title":"PotHole",
+   "detail":"The pot hole on E street",
    "coordinates":{
       "latitude":"42.951427",
       "longitude":"-123.364199"
-   },
-   "info":{
-      "caption":"The pot hole on E street",
-      "title":"PotHole"
    },
    "image":{
       "url":"url-to-img-uploaded-to-users-gaia-bucket"
@@ -33,7 +31,7 @@ Once again the Task json files are stored in the users preferred storage, that i
 ```
 {
    "title":"Buy Tamper",
-   "details":"Need to buy a tamper for pot hole repair",
+   "detail":"Need to buy a tamper for pot hole repair",
    "symbol":"BTC",
    "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
    "amount": "0.01",
@@ -51,20 +49,24 @@ Once again the Task json files are stored in the users preferred storage, that i
 
 # sample Project
 
-Info: Projects, the file names are prefixed (`project_`) and concatenated with an incremental value, for example `project_1.json` would be similar to the following Project sample json file itself. 
+Info: Projects, the file names are prefixed (`project_`) and concatenated with an incremental value, for example `project_1.json` would be similar to the following Task sample json file itself. 
 
-Once again the Project json files are stored in the users preferred storage, that is facilitated through the Blockstack GAIA storage methods.
+Once again the Project json files are stored in the users preferred storage, that is facilitated through the Blockstack GAIA storage methods. (The image should be selected by associated owned Tags)
+
 ```
 {
+   "title":"Fix a Pothole",
+   "detail":"We need to fix the pot hole on E street",
+   "symbol":"BTC",
+   "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
+   "goal":"1.23",
+   "image":{
+      "url":"url-to-img-uploaded-to-users-gaia-bucket"
+   },
    "contacts":{
       "website":"https://cryptocracy.io",
       "phone":"888-747-1337",
       "email":"admin@cryptocracy.io"
-   },
-   "crypto":{
-      "symbol":"BTC",
-      "goal":"1.23",
-      "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G"
    },
    "coordinates":{
       "latitude":"42.951427",
@@ -73,16 +75,11 @@ Once again the Project json files are stored in the users preferred storage, tha
    "info":{
       "category":"Roads",
       "type":"Donation",
-      "stage":"In Progress",
-      "detail":"We need to fix the pot hole on E street",
-      "title":"Fix a Pothole"
-   },
-   "image":{
-      "url":""
+      "stage":"In Progress"
    },
    "completedtime":"",
    "createdtime":1533912654214,
-   "archived": false,
+   "archived":false,
    "v":"0.0.1",
    "id":"",
    "tags":[
