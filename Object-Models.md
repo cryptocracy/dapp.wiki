@@ -25,6 +25,8 @@ Both image png and Tag json files are stored in the users preferred storage, tha
 }
 ```
 
+***
+
 # sample Task
 
 Info: Tasks, the file names are prefixed (`task_`) and concatenated with an incremental value, for example `task_1.json` would be similar to the following Task sample json file itself. 
@@ -46,6 +48,8 @@ Once again the Task json files are stored in the users preferred storage, that i
 }
 
 ```
+
+***
 
 # sample Project
 
