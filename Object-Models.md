@@ -1,6 +1,10 @@
 # sample Tag
 
-about Tagging, the file names needs prefixed (`image_` and `tag_`) and concatenated with an incremental value, for example the associated image would be `image_1.png` and the 
+Info: Tags, the file names are prefixed (`image_` and `tag_`) and concatenated with an incremental value, for example `tag_1.json` would be similar to the following sample json itself. (The associated image uploaded image would be `image_1.png`.) 
+
+Both image png and Tag json files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods.
+
+
 ```
 {
    "coordinates":{
@@ -22,6 +26,10 @@ about Tagging, the file names needs prefixed (`image_` and `tag_`) and concatena
 ```
 
 # sample Task
+
+Info: Tasks, the file names are prefixed (`task_`) and concatenated with an incremental value, for example `task_1.json` would be similar to the following Task sample json file itself. 
+
+Once again the Task json files are stored in the users preferred storage, that is facilitated through the Blockstack GAIA storage methods.
 ```
 {
    "title":"Buy Tamper",
@@ -40,6 +48,10 @@ about Tagging, the file names needs prefixed (`image_` and `tag_`) and concatena
 ```
 
 # sample Project
+
+Info: Projects, the file names are prefixed (`project_`) and concatenated with an incremental value, for example `project_1.json` would be similar to the following Project sample json file itself. 
+
+Once again the Project json files are stored in the users preferred storage, that is facilitated through the Blockstack GAIA storage methods.
 ```
 {
    "contacts":{
