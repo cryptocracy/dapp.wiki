@@ -13,6 +13,7 @@
       "url":"url-to-img-stored-in-users-gaia-bucket"
    },
    "createdtime": "1535158186",
+   "active": true,
    "id":""
 }
 ```
