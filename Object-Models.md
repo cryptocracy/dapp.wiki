@@ -1,4 +1,4 @@
-# a Tag
+# sample Tag
 ```
 {
    "coordinates":{
@@ -10,62 +10,78 @@
       "title":"PotHole"
    },
    "image":{
-      "url":"url-to-img-stored-in-users-gaia-bucket"
+      "url":"url-to-img-uploaded-to-users-gaia-bucket"
    },
-   "createdtime": "1535158186",
    "active": true,
+   "createdtime": "1533912625383",
+   "v":"0.0.1",
    "id":""
 }
 ```
 
-# a Task
-
-# a Project
+# sample Task
 ```
 {
-  "contacts":{
-    "website":"https://cryptocracy.io",
-    "phone":"888-747-1337",
-    "email":"admin@cryptocracy.io"
-  },
-  "crypto":{
-    "symbol":"BTC",
-    "goal":"1.23",
-    "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G"
-  },
-  "coordinates":{
-    "latitude":"42.951427",
-    "longitude":"-123.364199"
-  },
-  "info":{
-    "category":"Roads",
-    "type":"Donation",
-    "stage":"In Progress",
-    "detail":"We need to fix the pot hole on E street",
-    "title":"Fix a Pothole"
-  },
-  "image":{
-    "url":""
-  },
-  "tags":[
-    "tagURL1",
-    "tagURL2",
-    "tagURL3",
-    "tagURL4",
-    "tagURL5",
-    "tagURLect"
-  ],
-  "tasks":[
-    "taskURL1",
-    "taskURL2",
-    "taskURL3",
-    "taskURL4",
-    "taskURL5",
-    "taskURLect"
-  ],
-  "v":"0.0.1",
-  "createdtime": "1535158877",
-  "completedtime": "",
-  "id":""
+   "title":"Buy Tamper",
+   "details":"Need to buy a tamper for pot hole repair",
+   "symbol":"BTC",
+   "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
+   "amount": "0.01",
+   "complete":true,
+   "completedtime":1533956969175,
+   "createdtime":1533012828889,
+   "v":"0.0.1",
+   "id":""
+}
+
+```
+
+# sample Project
+```
+{
+   "contacts":{
+      "website":"https://cryptocracy.io",
+      "phone":"888-747-1337",
+      "email":"admin@cryptocracy.io"
+   },
+   "crypto":{
+      "symbol":"BTC",
+      "goal":"1.23",
+      "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G"
+   },
+   "coordinates":{
+      "latitude":"42.951427",
+      "longitude":"-123.364199"
+   },
+   "info":{
+      "category":"Roads",
+      "type":"Donation",
+      "stage":"In Progress",
+      "detail":"We need to fix the pot hole on E street",
+      "title":"Fix a Pothole"
+   },
+   "image":{
+      "url":""
+   },
+   "completedtime":"",
+   "createdtime":"1533912654214",
+   "v":"0.0.1",
+   "id":"",
+   "tags":[
+      "tagURL1",
+      "tagURL2",
+      "tagURL3",
+      "tagURL4",
+      "tagURL5",
+      "tagURLect"
+   ],
+   "tasks":[
+      "taskURL1",
+      "taskURL2",
+      "taskURL3",
+      "taskURL4",
+      "taskURL5",
+      "taskURLect"
+   ]
 }
 ```
