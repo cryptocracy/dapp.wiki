@@ -13,7 +13,7 @@
       "url":"url-to-img-uploaded-to-users-gaia-bucket"
    },
    "active": true,
-   "createdtime": "1533912625383",
+   "createdtime":1533912625383,
    "v":"0.0.1",
    "id":""
 }
@@ -64,7 +64,7 @@
       "url":""
    },
    "completedtime":"",
-   "createdtime":"1533912654214",
+   "createdtime":1533912654214,
    "v":"0.0.1",
    "id":"",
    "tags":[
