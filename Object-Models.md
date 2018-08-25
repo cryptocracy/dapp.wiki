@@ -60,9 +60,6 @@ Once again the Project json files are stored in the users preferred storage, tha
    "symbol":"BTC",
    "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
    "goal":"1.23",
-   "image":{
-      "url":"url-to-img-uploaded-to-users-gaia-bucket"
-   },
    "contacts":{
       "website":"https://cryptocracy.io",
       "phone":"888-747-1337",
@@ -71,6 +68,9 @@ Once again the Project json files are stored in the users preferred storage, tha
    "coordinates":{
       "latitude":"42.951427",
       "longitude":"-123.364199"
+   },
+   "image":{
+      "url":"url-to-img-uploaded-to-users-gaia-bucket"
    },
    "info":{
       "category":"Roads",
