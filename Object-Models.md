@@ -1,8 +1,12 @@
 # sample Tag
 
-Info: Tags, the file names are prefixed (`image_` and `tag_`) and concatenated with an incremental value, for example `tag_1.json` would be similar to the following sample json itself. (The associated image uploaded image would be `image_1.png`.). To explain why it has a BTC option on the Tag, it is enable a $ tip back to the discoverer of the Point of Interest, for example tipping the user who pointed out the Pot Hole
+Info: Tags, the file names are prefixed epoch timestamps. for example `tag_1533912625383.json` would be similar to the following sample tag json itself. (The associated image uploaded image would be `image_1533912625383.png`.). 
 
-Both image png and Tag json files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods. 
+FYI: it has a BTC address on the Tag, to enable a $ tip back to the discoverer of the Point of Interest, for example tipping the user who pointed out the Pot Hole.
+
+Note: `image_1533912625383.png` and the `tag_1533912625383.json` files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods. 
+
+In our example the `tag_1533912625383.json` should also be appended into a master `my_tags.json` file specific to the user and the tags component. This is what we will index against into our postgres db, to form our searchable content.
 ```
 {
    "title":"PotHole",
@@ -27,9 +31,14 @@ Both image png and Tag json files are stored in the users preferred storage, tha
 
 # sample Task
 
-Info: Tasks, the file names are prefixed (`task_`) and concatenated with an incremental value, for example `task_1.json` would be similar to the following Task sample json file itself. 
+Info: Tasks, the file names are prefixed epoch timestamps. for example `task_1533012828889.json` would be similar to the following sample task json itself. 
 
-Once again the Task json files are stored in the users preferred storage, that is facilitated through the Blockstack GAIA storage methods.
+FYI: it has a BTC address and amount on the Task, to enable a payout request per Task, for example user might need to be paid to accomplish a particular objective as described in the Task.
+
+Note: `task_1533012828889.json` file would stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods. 
+
+In our example the `task_1533012828889.json` should also be appended into its relative master `my_tasks.json` file, that is specific to the user and the tasks component. This is what we will index against into our postgres db, to form our searchable content.
+
 ```
 {
    "title":"Buy Tamper",
@@ -51,9 +60,13 @@ Once again the Task json files are stored in the users preferred storage, that i
 
 # sample Project
 
-Info: Projects, the file names are prefixed (`project_`) and concatenated with an incremental value, for example `project_1.json` would be similar to the following Task sample json file itself. 
+Info: Projects, the file names are prefix + epoch timestamps. for example `project_1533912654214.json` would be similar to the following sample project json itself. (The associated image uploaded image would be `image_1533912654214.png`.). 
 
-Once again the Project json files are stored in the users preferred storage, that is facilitated through the Blockstack GAIA storage methods. (The image should be selected by associated owned Tags)
+FYI: it has a BTC address on the Project, to enable a donation to the Project directly.
+
+Note: `image_1533912654214.png` and the `project_1533912654214.json` files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods. 
+
+In our example the `project_1533912654214.json` should also be appended into a master `my_projects.json` file specific to the user and the tags component. This is what we will index against into our postgres db, to form our searchable content.
 
 ```
 {
