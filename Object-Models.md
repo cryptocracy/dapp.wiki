@@ -5,8 +5,8 @@ Info: Tags, the file names are prefixed (`image_` and `tag_`) and concatenated w
 Both image png and Tag json files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods. 
 ```
 {
-   "tag":"PotHole",
-   "caption":"The pot hole on E street",
+   "title":"PotHole",
+   "detail":"The pot hole on E street",
    "symbol":"BTC",
    "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
    "coordinates":{
