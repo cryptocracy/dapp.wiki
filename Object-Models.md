@@ -1,12 +1,14 @@
 # sample Tag
 
-Info: Tags, the file names are prefixed (`image_` and `tag_`) and concatenated with an incremental value, for example `tag_1.json` would be similar to the following sample json itself. (The associated image uploaded image would be `image_1.png`.) 
+Info: Tags, the file names are prefixed (`image_` and `tag_`) and concatenated with an incremental value, for example `tag_1.json` would be similar to the following sample json itself. (The associated image uploaded image would be `image_1.png`.). To explain why it has a BTC option on the Tag, it is enable a $ tip back to the discoverer of the Point of Interest, for example tipping the user who pointed out the Pot Hole
 
-Both image png and Tag json files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods.
+Both image png and Tag json files are stored in the users preferred storage, thats facilitated through the Blockstack GAIA storage methods. 
 ```
 {
    "title":"PotHole",
    "detail":"The pot hole on E street",
+   "symbol":"BTC",
+   "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
    "coordinates":{
       "latitude":"42.951427",
       "longitude":"-123.364199"
