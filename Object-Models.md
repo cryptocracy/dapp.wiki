@@ -90,7 +90,8 @@ In our example the `project_1533912654214.json` should also be appended into a m
    "info":{
       "category":"Roads",
       "type":"Donation",
-      "stage":"In Progress"
+      "stage":"In Progress",
+      "color":"C4FAFF"
    },
    "completedtime":"",
    "createdtime":1533912654214,
