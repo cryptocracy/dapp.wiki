@@ -8,18 +8,31 @@ Souq is a Decentralized Crypto Crowdfunding application built on Blockstack.
 
 You will need a Blockstack ID via the [Blockstack Browser](https://blockstack.org/install/). 
 
-(You can also get a free ID while signing in if signing in via mobile device)
-
-### 
-
+***
+### Dashboard
+You can easily customize what you want to see at a glance by defining what modules are visible and what you want to track.
+***
+### Profiles
+You have a unique profile page that showcases your public Markers, Images, Tags, Tasks, and Projects.
+***
+### Wallet
+Send and Receive tokens; to Names, to Markers, to Images, to Tags, to Tasks, to Projects, or to traditional Addresses.
+***
+### Contacts
+Add peers to your Contacts to follow what they post, and conveniently Send tokens to them by Name.
+***
+### Markers
+Set geographic points of interest and link them to crypto addresses so you can receive tips for what you discover.
+***
+### Images
+Upload a picture, set its crypto address, add some of your Tags and a Marker to enable more awareness.
+***
 ### Tags
-
-More info coming soon
-
+Create custom hash Tags that are capable of receiving tips via a specified crypto address.
+***
 ### Tasks
-
-More info coming soon
-
+Transparently present the specific endeveors of your Project and receive pay outs as you complete work.
+***
 ### Projects
-
-More info coming soon
+You and your partners can manage the input and output of your funding to empower the completion of your stated objectives.
+***
