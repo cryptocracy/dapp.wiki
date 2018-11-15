@@ -1,6 +1,11 @@
+Work in Progress
+
+***
+
+
 # sample Marker
 
-Info: Markers, the file names are prefixed epoch timestamps. for example `marker_1533912626783.json` would be similar to the following sample tag json itself.
+Info: Markers, the file names are prefixed epoch timestamps. for example `marker_1533912626783.json` would be similar to the following sample marker json itself.
 
 ```
 {
@@ -17,10 +22,14 @@ Info: Markers, the file names are prefixed epoch timestamps. for example `marker
    "v":"0.0.1",
    "id":""
 }
+```
+
+***
+
 
 # sample Image
 
-Info: Images, the file names are prefixed epoch timestamps. for example `image_1533912625553.json` would be similar to the following sample tag json itself.
+Info: Images, after image is uploaded to GAIA, the related file name is a prefixed epoch timestamp. for example `image_1533912625553.json` would be similar to the following sample image json.
 
 ```
 {
@@ -34,6 +43,10 @@ Info: Images, the file names are prefixed epoch timestamps. for example `image_1
    "v":"0.0.1",
    "id":""
 }
+```
+
+***
+
 
 # sample Tag
 
@@ -54,7 +67,8 @@ Info: Tags, the file names are prefixed epoch timestamps. for example `tag_15339
 
 ***
 
-# sample Task (WIP)
+
+# sample Task
 
 Info: Tasks, the file names are prefixed epoch timestamps. for example `task_1533012828889.json` would be similar to the following sample task json itself. 
 
@@ -77,7 +91,8 @@ Info: Tasks, the file names are prefixed epoch timestamps. for example `task_153
 
 ***
 
-# sample Project (WIP)
+
+# sample Project
 
 Info: Projects, the file names are prefix + epoch timestamps. for example `project_1533912654214.json` would be similar to the following sample project json itself. 
 
