@@ -24,11 +24,14 @@ Add peers to your Contacts to follow what they post, and conveniently Send token
 ### Markers
 Set geographic points of interest and link them to crypto addresses so you can receive tips for what you discover.
 ***
+### Tags
+Create custom hash Tags that are capable of receiving tips via a specified crypto address.
+***
 ### Images
 Upload a picture, set its crypto address, add some of your Tags and a Marker to enable more awareness.
 ***
-### Tags
-Create custom hash Tags that are capable of receiving tips via a specified crypto address.
+### Events
+Set a Start and End Date and Time, add Tags, a Marker, some Images, and a crypto address to raise funds.
 ***
 ### Tasks
 Transparently present the specific endeveors of your Project and receive pay outs as you complete work.
