@@ -60,7 +60,7 @@ note: favorites exist at `my_favevents.json`
 
 sample for the `my_tasks.json` 
 ```
-Details coming soon.
+structure details coming soon.
 ```
 note: favorites exist at `my_favtasks.json`
 -----
@@ -69,7 +69,7 @@ note: favorites exist at `my_favtasks.json`
 
 sample for the `my_projects.json` 
 ```
-Details coming soon.
+structure details coming soon.
 ```
 note: favorites exist at `my_favprojects.json`
 -----
