@@ -15,6 +15,7 @@ sample for the `my_tags.json`
 }
 ```
 note: favorites exist at `my_favtags.json`
+
 -----
 
 ## Markers Index file
@@ -28,6 +29,7 @@ sample for the `my_markers.json`
 }
 ```
 note: favorites exist at `my_favmarkers.json`
+
 -----
 
 ## Images Index file
@@ -41,6 +43,7 @@ sample for the `my_images.json`
 }
 ```
 note: favorites exist at `my_favimages.json`
+
 -----
 
 ## Events Index file
@@ -54,6 +57,7 @@ sample for the `my_events.json`
 }
 ```
 note: favorites exist at `my_favevents.json`
+
 -----
 
 ## Tasks Indices
@@ -63,6 +67,7 @@ sample for the `my_tasks.json`
 structure details coming soon.
 ```
 note: favorites exist at `my_favtasks.json`
+
 -----
 
 ## Projects Indices
@@ -72,4 +77,5 @@ sample for the `my_projects.json`
 structure details coming soon.
 ```
 note: favorites exist at `my_favprojects.json`
+
 -----
