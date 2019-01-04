@@ -10,13 +10,13 @@ You will need a Blockstack ID via the [Blockstack Browser](https://blockstack.or
 
 ***
 ### Dashboard
-You can easily customize what you want to see at a glance by defining what modules are visible and what you want to track.
+Easily discover nearby content on the Map and with Graphs visualize your Wallet transaction history.
 ***
 ### Profiles
 You have a unique profile page that showcases your public Markers, Images, Tags, Tasks, and Projects.
 ***
 ### Wallet
-Send and Receive tokens; to Names, to Markers, to Images, to Tags, to Tasks, to Projects, or to traditional Addresses.
+Send and Receive tokens; to Names, to Markers, to Tags, to Images, to Events, to Tasks, to Projects, or to traditional Addresses.
 ***
 ### Contacts
 Add peers to your Contacts to follow what they post, and conveniently Send tokens to them by Name.
