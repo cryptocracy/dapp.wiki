@@ -60,7 +60,7 @@ note: favorites exist at `my_favevents.json`
 
 -----
 
-## Tasks Indices
+## Tasks Index file
 
 sample for the `my_tasks.json` 
 ```
@@ -70,7 +70,7 @@ note: favorites exist at `my_favtasks.json`
 
 -----
 
-## Projects Indices
+## Projects Index file
 
 sample for the `my_projects.json` 
 ```
