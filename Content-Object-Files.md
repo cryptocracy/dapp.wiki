@@ -1,12 +1,11 @@
-Work in Progress
+All content json file names follow a simple name convention of `type_` + `createdtime`
+
 
 ***
 
-
 # sample Marker
 
-Info: Markers, the file names are prefixed epoch timestamps. for example `marker_1533912626783.json` would be similar to the following sample marker json itself.
-
+Example `marker_1533912626783.json`:
 ```
 {
    "title":"PotHole",
@@ -26,51 +25,108 @@ Info: Markers, the file names are prefixed epoch timestamps. for example `marker
 
 ***
 
+# sample Tag
+
+Example `tag_1543614357670.json`:
+
+```
+{
+   "title":"Liberty",
+   "address":"1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi",
+   "symbol":"BTC",
+   "private":false,
+   "archived":false,
+   "v":"0.0.1",
+   "id":"",
+   "createdtime":1543614357670,
+   "owner":"1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi",
+   "ownername":"neo.id"
+}
+```
+
+***
 
 # sample Image
 
-Info: Images, after image is uploaded to GAIA, the related file name is a prefixed epoch timestamp. for example `image_1533912625553.json` would be similar to the following sample image json.
+Example `image_1543627287549.json`:
 
 ```
 {
-   "title":"PotHole",
-   "symbol":"BTC",
-   "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
-   "image":"imageURL",
-   "createdtime":1533912625553,
-   "archived": false,
-   "limit": false,
-   "v":"0.0.1",
-   "id":""
+  "title": "Souq",
+  "detail": "Souq Logo at Statue of Liberty",
+  "address": "1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
+  "tags": {
+    "0": {
+      "address": "https://gaia.blockstack.org/hub/1J2zZLAvi1z5mvYvvCthYEyatsno3wBMX2/tag_1535953161099.json",
+      "title": "Cryptocracy"
+    },
+    "1": {
+      "address": "https://gaia.blockstack.org/hub/1J2zZLAvi1z5mvYvvCthYEyatsno3wBMX2/tag_1535936117166.json",
+      "title": "Souq"
+    }
+  },
+  "marker": {
+    "address": "https://gaia.blockstack.org/hub/1J2zZLAvi1z5mvYvvCthYEyatsno3wBMX2/marker_1543441070979.json",
+    "title": "Liberty"
+  },
+  "symbol": "BTC",
+  "image": "https://gaia.blockstack.org/hub/1J2zZLAvi1z5mvYvvCthYEyatsno3wBMX2/image_1545195718734.png",
+  "limit": false,
+  "archived": false,
+  "v": "0.0.1",
+  "id": "",
+  "createdtime": 1543627287549,
+  "owner": "1J2zZLAvi1z5mvYvvCthYEyatsno3wBMX2"
 }
 ```
 
 ***
 
 
-# sample Tag
+# sample Event
 
-Info: Tags, the file names are prefixed epoch timestamps. for example `tag_1533912625383.json` would be similar to the following sample tag json itself.
+Example `event_1543627287549.json`:
 
 ```
 {
-   "title":"PotHole",
-   "symbol":"BTC",
-   "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
-   "createdtime":1533912625383,
-   "archived": false,
-   "limit": false,
-   "v":"0.0.1",
-   "id":""
+  "title": "Liberty New Years 2019",
+  "description": "Celebrate the New Years in Liberty State Park",
+  "address": "1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi",
+  "start": "2019-01-01T07:45:00.000Z",
+  "end": "2019-01-01T08:15:00.000Z",
+  "tags": [
+    {
+      "address": "https://gaia.blockstack.org/hub/1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi/tag_1543614357670.json",
+      "title": "Liberty"
+    }
+  ],
+  "images": [
+    {
+      "address": "https://gaia.blockstack.org/hub/1J2zZLAvi1z5mvYvvCthYEyatsno3wBMX2/image_1543627287549.json",
+      "title": "Souq"
+    }
+  ],
+  "marker": {
+    "address": "https://gaia.blockstack.org/hub/1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi/marker_1543613459349.json",
+    "title": "Liberty State Park"
+  },
+  "symbol": "BTC",
+  "event": null,
+  "limit": false,
+  "archived": false,
+  "v": "0.0.1",
+  "id": "",
+  "createdtime": 1546048871294,
+  "owner": "1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi",
+  "ownername": "neo.id"
 }
 ```
 
 ***
-
 
 # sample Task
 
-Info: Tasks, the file names are prefixed epoch timestamps. for example `task_1533012828889.json` would be similar to the following sample task json itself. 
+Example `task_1533012828889.json` (WIP) 
 
 ```
 {
@@ -91,10 +147,9 @@ Info: Tasks, the file names are prefixed epoch timestamps. for example `task_153
 
 ***
 
-
 # sample Project
 
-Info: Projects, the file names are prefix + epoch timestamps. for example `project_1533912654214.json` would be similar to the following sample project json itself. 
+Example `project_1533912654214.json`: (WIP)
 
 ```
 {
@@ -119,29 +174,27 @@ Info: Projects, the file names are prefix + epoch timestamps. for example `proje
    "archived":false,
    "v":"0.0.1",
    "id":"",
-   "marker":"markerURL",
-   "images":[
-      "imageURL1",
-      "imageURL2",
-      "imageURL3",
-      "imageURL4",
-      "imageURL5",
-      "imageURLect"
-   ],
+   "marker":{
+      "address":"https://gaia.blockstack.org/hub/1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi/marker_1543613459349.json",
+      "title":"Liberty State Park"
+   },
    "tags":[
-      "tagURL1",
-      "tagURL2",
-      "tagURL3",
-      "tagURL4",
-      "tagURL5"
+      {
+         "address":"https://gaia.blockstack.org/hub/1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi/tag_1543614357670.json",
+         "title":"Liberty"
+      }
+   ],
+   "images":[
+      {
+         "address":"https://gaia.blockstack.org/hub/1J2zZLAvi1z5mvYvvCthYEyatsno3wBMX2/image_1543627287549.json",
+         "title":"Souq"
+      }
    ],
    "tasks":[
-      "taskURL1",
-      "taskURL2",
-      "taskURL3",
-      "taskURL4",
-      "taskURL5",
-      "taskURLect"
+      {
+         "address":"https://gaia.blockstack.org/hub/1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi/tasks_1543614357331.json",
+         "title":"FakeTask"
+      }
    ]
 }
 ```
