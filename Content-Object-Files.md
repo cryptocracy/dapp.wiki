@@ -136,6 +136,7 @@ Example `task_1533012828889.json` (WIP)
    "symbol":"BTC",
    "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
    "amount":"0.01",
+   "duedate" :"1533956960000",
    "tags":[
       {
          "address":"https://gaia.blockstack.org/hub/1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi/tag_1543614357670.json",
