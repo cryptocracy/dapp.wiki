@@ -132,13 +132,29 @@ Example `task_1533012828889.json` (WIP)
 {
    "title":"Buy Tamper",
    "detail":"Need to buy a tamper for pot hole repair",
+   "stage":"In Progress",
    "symbol":"BTC",
    "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
-   "amount": "0.01",
-   "complete":true,
+   "amount":"0.01",
+   "tags":[
+      {
+         "address":"https://gaia.blockstack.org/hub/1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi/tag_1543614357670.json",
+         "title":"Liberty"
+      }
+   ],
+   "images":[
+      {
+         "address":"https://gaia.blockstack.org/hub/1J2zZLAvi1z5mvYvvCthYEyatsno3wBMX2/image_1543627287549.json",
+         "title":"Souq"
+      }
+   ],
+   "marker":{
+      "address":"https://gaia.blockstack.org/hub/1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi/marker_1543613459349.json",
+      "title":"Liberty State Park"
+   },
    "completedtime":1533956969175,
    "createdtime":1533012828889,
-   "archived": false,
+   "archived":false,
    "v":"0.0.1",
    "id":""
 }
@@ -155,9 +171,10 @@ Example `project_1533912654214.json`: (WIP)
 {
    "title":"Fix a Pothole",
    "detail":"We need to fix the pot hole on E street",
+   "stage":"In Progress",
    "symbol":"BTC",
    "address":"1LhbrBMnicrPYAouVyNTcSFBQjDrZBQ18G",
-   "goal":"1.23",
+   "amount":"1.23",
    "contacts":{
       "website":"https://cryptocracy.io",
       "phone":"888-747-1337",
