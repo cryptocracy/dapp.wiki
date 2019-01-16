@@ -1,4 +1,4 @@
-# Welcome to the Souq dApp Wiki
+# Welcome to the Souq Wiki
 
 ## Info
 
