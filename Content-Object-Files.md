@@ -25,27 +25,6 @@ Example `marker_1533912626783.json`:
 
 ***
 
-# sample Tag
-
-Example `tag_1543614357670.json`:
-
-```
-{
-   "title":"Liberty",
-   "address":"1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi",
-   "symbol":"BTC",
-   "private":false,
-   "archived":false,
-   "v":"0.0.1",
-   "id":"",
-   "createdtime":1543614357670,
-   "owner":"1CP6jEKuGgMXvrtLWmY6j8bGCRFr2EssVi",
-   "ownername":"neo.id"
-}
-```
-
-***
-
 # sample Image
 
 Example `image_1543627287549.json`:
