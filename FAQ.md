@@ -22,6 +22,6 @@ Video Answer: [Cryptocracy Dashboard](https://www.youtube.com/watch?v=5IlU8FYW09
 
 ***
 
-## 5. How do I create Markers for others to find my content by location ?
+## 5. How do I create Markers so my content can be found by location ?
 
 Video Answer: [Cryptocracy Markers](https://www.youtube.com/watch?v=aTxsYw82D84&list=PLUdFA44fiMvj8SVvTRXHGoRkoR7Y1fu-B&index=5)
