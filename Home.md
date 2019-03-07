@@ -1,14 +1,14 @@
-# Welcome to the Souq Wiki
+# Welcome to the Cryptocracy Wiki
 
 ## Info
 
-Souq has a [Public Trello Development Board](https://trello.com/b/cbWe2iS4/development-of-souq) where users can vote upon what they would like to see prioritized in development.
+Cryptocracy (previously known as Souq) has a [Public Trello Development Board](https://trello.com/b/cbWe2iS4/development-of-souq) where users can vote upon what they would like to see prioritized in development.
 If something is not on the Trello board but you think it should be, [open a issue here on our github repo](https://github.com/cryptocracy/dapp/issues/new) for review.
 
 
 ## Intro
 
-Souq is a Decentralized Crypto Crowdfunding application built on Blockstack.
+Cryptocracy is a Democratized Crowdfunding application built on Bitcoin and Blockstack.
 
 ### Prerequisites 
 
