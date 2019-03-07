@@ -22,16 +22,16 @@ Easily discover nearby content on the Map and with Graphs visualize your Wallet 
 You have a unique profile page that showcases your public Markers, Images, Tags, Tasks, and Projects.
 ***
 ### Wallet
-Send and Receive tokens; to Names, to Markers, to Tags, to Images, to Events, to Tasks, to Projects, or to traditional Addresses.
+Send and Receive tokens; to Names, to Markers, to Images, to Events, to Tasks, to Projects, or to traditional Addresses.
 ***
 ### Contacts
 Add peers to your Contacts to follow what they post, and conveniently Send tokens to them by Name.
 ***
 ### Markers
-Set geographic points of interest and link them to crypto addresses so you can receive tips for what you discover.
+Set geographic points of interest for content search and discovery by location.
 ***
 ### Tags
-Create custom hash Tags that are capable of receiving tips via a specified crypto address.
+Create custom hash Tags that are used for content search and discovery by string.
 ***
 ### Images
 Upload a picture, set its crypto address, add some of your Tags and a Marker to enable more awareness.
